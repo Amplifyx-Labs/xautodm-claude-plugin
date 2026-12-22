@@ -51,8 +51,9 @@ To add only the connector, use this MCP server URL in Claude: `https://new-api.x
 
 ## Data
 
-Claude receives the figures and names listed above, and nothing about the people you contact. The connection's key is
-stored as a one-way hash. Privacy policy: https://xautodm.com/privacy. Terms: https://xautodm.com/terms.
+Claude receives the figures and names listed above, and your campaigns' settings, which include the message you wrote
+and the source you chose, such as a profile or keyword. It doesn't receive leads, recipients or conversations. The
+connection's key is stored as a one-way hash. Privacy policy: https://xautodm.com/privacy. Terms: https://xautodm.com/terms.
 
 ## Troubleshooting and support
 
