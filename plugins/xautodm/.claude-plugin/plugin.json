@@ -1,0 +1,19 @@
+{
+  "name": "xautodm",
+  "displayName": "XAutoDM",
+  "version": "1.0.0",
+  "description": "Work your X and Telegram cold DM outreach from Claude: lead lists, campaigns, Telegram group leads and one inbox for replies.",
+  "author": {
+    "name": "AmplifyX Labs",
+    "url": "https://xautodm.com"
+  },
+  "homepage": "https://xautodm.com",
+  "license": "MIT",
+  "keywords": ["x", "twitter", "telegram", "cold-dm", "outreach", "mcp"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://xautodm.com/privacy",
+  "repository": "https://github.com/Amplifyx-Labs/xautodm-claude-plugin",
+  "documentationUrl": "https://xautodm.com/docs",
+  "termsOfServiceUrl": "https://xautodm.com/terms",
+  "supportUrl": "https://github.com/Amplifyx-Labs/xautodm-claude-plugin/issues"
+}

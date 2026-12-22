@@ -1,0 +1,20 @@
+{
+  "name": "xautodm",
+  "owner": {
+    "name": "AmplifyX Labs",
+    "url": "https://xautodm.com"
+  },
+  "metadata": {
+    "description": "XAutoDM for Claude: work your X and Telegram cold DM outreach from Claude: lead lists, campaigns, Telegram group leads and one inbox for replies."
+  },
+  "plugins": [
+    {
+      "name": "xautodm",
+      "source": "./plugins/xautodm",
+      "description": "Work your X and Telegram cold DM outreach from Claude: lead lists, campaigns, Telegram group leads and one inbox for replies.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "keywords": ["x", "twitter", "telegram", "cold-dm", "outreach", "mcp"]
+    }
+  ]
+}
