@@ -13,4 +13,7 @@ Or from a terminal: `claude plugin marketplace add Amplifyx-Labs/xautodm-claude-
 It connects to XAutoDM's hosted MCP server (`https://new-api.xautodm.com/mcp`) and signs in with OAuth: no API key to
 paste. See [plugins/xautodm](plugins/xautodm/README.md) for what it can do.
 
+There is also a reporting-only plugin, [XAutoDM Reports](plugins/xautodm-reports/README.md), which reads results and can
+pause a campaign but cannot send, launch or read messages.
+
 MIT licensed.

@@ -14,7 +14,27 @@
       "description": "Work your X and Telegram cold DM outreach from Claude: lead lists, campaigns, Telegram group leads and one inbox for replies.",
       "version": "1.0.0",
       "category": "marketing",
-      "keywords": ["x", "twitter", "telegram", "cold-dm", "outreach", "mcp"]
+      "keywords": [
+        "x",
+        "twitter",
+        "telegram",
+        "cold-dm",
+        "outreach",
+        "mcp"
+      ]
+    },
+    {
+      "name": "amplifyx-xautodm-reports",
+      "source": "./plugins/xautodm-reports",
+      "description": "Reports on your XAutoDM account: results, account status, list sizes and campaign progress. Can pause a campaign. Can't send, launch or read messages.",
+      "version": "1.0.0",
+      "category": "marketing",
+      "keywords": [
+        "reporting",
+        "analytics",
+        "campaigns",
+        "mcp"
+      ]
     }
   ]
 }

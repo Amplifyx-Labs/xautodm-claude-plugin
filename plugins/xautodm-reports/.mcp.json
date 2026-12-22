@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xautodm-reports": {
+      "type": "http",
+      "url": "https://new-api.xautodm.com/reports/mcp"
+    }
+  }
+}

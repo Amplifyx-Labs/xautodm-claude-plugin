@@ -1,0 +1,19 @@
+{
+  "name": "amplifyx-xautodm-reports",
+  "displayName": "XAutoDM Reports by AmplifyX Labs",
+  "version": "1.0.0",
+  "description": "Reports on your XAutoDM account: results, account status, list sizes and campaign progress. Can pause a campaign. Can't send, launch or read messages.",
+  "author": {
+    "name": "AmplifyX Labs",
+    "url": "https://xautodm.com"
+  },
+  "homepage": "https://xautodm.com",
+  "license": "MIT",
+  "keywords": ["reporting", "analytics", "campaigns", "marketing", "mcp"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://xautodm.com/privacy",
+  "repository": "https://github.com/Amplifyx-Labs/xautodm-claude-plugin",
+  "documentationUrl": "https://github.com/Amplifyx-Labs/xautodm-claude-plugin/blob/main/plugins/xautodm-reports/README.md",
+  "termsOfServiceUrl": "https://xautodm.com/terms",
+  "supportUrl": "https://github.com/Amplifyx-Labs/xautodm-claude-plugin/issues"
+}
